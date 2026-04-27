@@ -1,0 +1,31 @@
+---
+description: Contexto obligatorio del stack tecnologico del proyecto
+alwaysApply: true
+---
+
+# Stack Tecnologico del Proyecto
+
+## Contexto del repositorio
+
+- Monorepo con dos paquetes: `backend/` y `frontend/`.
+- No asumir frameworks o librerias fuera de lo declarado en `package.json`.
+
+## Backend (fuente de verdad: `backend/package.json`)
+
+- Runtime y lenguaje: Node.js + TypeScript.
+- API: Express.
+- ORM y DB: Prisma + PostgreSQL.
+- Testing: Jest con ts-jest.
+
+## Frontend (fuente de verdad: `frontend/package.json`)
+
+- UI: React + TypeScript.
+- Routing: react-router-dom.
+- Testing: Jest + Testing Library.
+
+## Reglas de implementacion
+
+- Mantener consistencia con arquitectura por capas del backend (`application`, `domain`, `presentation`, `routes`).
+- Preferir cambios pequenos y especificos en el paquete afectado.
+- Antes de agregar dependencias nuevas, verificar si ya existe alternativa en el stack actual.
+- Usar comandos del paquete correcto (`backend/` o `frontend/`) para test y build.
